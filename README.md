@@ -18,22 +18,6 @@ I enjoy working across software development, data engineering, and applied AI �
 - Search,Know,Adapt,Proceed.
 - Interested in roles where I can learn quickly.
 
-### 🔬 Areas of Interest
-
-- Artificial Intelligence and Machine Learning
-- Data Engineering and Database Systems
-- Distributed Systems and Computer Science Fundamentals
-- Developer Tools and Open-Source Software
-- Research and Experimental Computing
-
-### 🛠️ Technologies
-
-**Languages:** Python, SQL, Swift
-
-**Areas I've worked with:** Application Development, Database Systems, AI/ML, Cloud Computing
-
-*Technology list reflects my current project experience and learning, not expert-level proficiency.*
-
 ### 🚀 Selected Projects
 
 - **[SpacedOut](https://github.com/gagankishoreint-glitch/SpacedOut)** — A native macOS productivity application featuring reminders, micro-task timers and Apple Reminders/Calendar integration.
@@ -41,18 +25,10 @@ I enjoy working across software development, data engineering, and applied AI �
 - **[Arc2.0](https://github.com/gagankishoreint-glitch/Arc2.0)** — A Python project.
 - **[PassGen](https://github.com/gagankishoreint-glitch/PassGen)** — A Python password generator.
 
-### 📚 Currently Exploring
-
-- Computer Science foundations and algorithms
-- Compiler construction and database internals
-- Machine learning and intelligent systems
-- Open-source development and research engineering
-
-### 🤝 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/gagan-kb-616611418/)
 - [GitHub](https://github.com/gagankishoreint-glitch)
-- Email: gagankishoreint@gmail.com
+- [Email] (gagankishoreint@gmail.com)
 
 
 

@@ -12,13 +12,13 @@ I enjoy working across software development, data engineering, and applied AI �
   <a href="./resume.pdf"><img src="https://img.shields.io/badge/Resume-View-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 </p>
 
-## 👨‍💻 About Me
+## About Me
 
 - Finding Tech & Fascinating tools/Gadgets to cure my Hikikomori Stage!
 - Search,Know,Adapt,Proceed.
 - Interested in roles where I can learn quickly.
 
-### 🚀 Selected Projects
+### Selected Projects
 
 - **[SpacedOut](https://github.com/gagankishoreint-glitch/SpacedOut)** — A native macOS productivity application featuring reminders, micro-task timers and Apple Reminders/Calendar integration.
 - **[Goal Recognition and Intention Inference](https://github.com/gagankishoreint-glitch/Goal-Recognition-and-Intention-Inference-in-Multi--Agent-Interaction-Environments)** — Exploring goal recognition and intention inference in multi-agent environments.
